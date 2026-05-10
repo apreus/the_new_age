@@ -1,0 +1,20 @@
+NEW AGE TAG DESCRIPTIONS
+All opening tags following the form <tag_name> will be matched with a corresponding closing tag following the form </tag_name>
+
+<volume> refers to a sequential series of issues, bound into a single volume in their  printed form and digitized as such (corresponds to OCR-generated text that corresponds to the contents of a single, digitized HathiTrust file)
+
+<issue> refers to a single, weekly issue of The New Age, initially published independently and later bound into a single volume.
+
+<issue_num> refers to the number(s) in the masthead used to identify specific issues of the New Age. The publication lists this in two ways: through an overall count and through volume and issue number. In the OCR, sometimes these numbers are contiguous and sometimes they are separate, meaning there may be one or two <issue_num> tags within an issue.
+
+<issue_date> refers to the date in the masthead corresponding to the specific issue.
+
+<article> refers to a continuous piece of writing that begins with a boldface title and usually (but not always) ends with an author name. Where present, title and author name are included in the <article> tag.
+
+<poem> refers to a full poem, either included within a longer articles or presented as a standalone piece. Where present, title and author are included in the <poem> tag.
+
+<in_line_poetry> refers to poetry quoted within prose sentences. "In-line" is something of a misnomer because verse lines need not appear in the same typographic line as prose text. <in_line_poetry> is distinguished from <poem> by the fact that it is a quotation included as part of a longer discussion, rather than a free-standing piece with a title and byline of its own.
+
+<error> refers to OCR errors that affect other labelling.
+
+<question> refers to a piece of text for which the label is unclear. 
